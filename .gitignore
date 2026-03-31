@@ -1,0 +1,42 @@
+# Backup directory
+back/
+
+# Log files
+*.log
+error_log
+contact_log.txt
+
+# System and IDE files
+.DS_Store
+.vscode/settings.json
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# PHP temporary files
+*.php~
+.php_cs.cache
+
+# WordPress files (if not needed in version control)
+wp-config.php
+
+# Node modules and build files
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Composer files
+vendor/
+composer.lock
+composer.phar
+
+# Temporary files
+*.tmp
+.temp/
+temp/
+
+# OS specific
+Thumbs.db
+.fuse*
